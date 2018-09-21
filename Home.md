@@ -14,5 +14,7 @@ Change IPv4 TOS value. keyword may be one of critical, inetcontrol, lowcost, low
 4. t :Causes nc to send RFC 854 DON'T and WON'T responses to RFC 854 DO and WILL requests. This makes it possible to use nc to script telnet sessions.
 5. U :Specifies to use UNIX-domain socket.
 
+![](https://github.com/Rohit-107/unix-and-shell-programing-16CS33/blob/master/Screenshot%20(14).png)
+
 output description:
 The nc (or netcat) utility is used for just about anything under the sun involving TCP, UDP, or UNIX-domain sockets. It can open TCP connections, send UDP packets, listen on arbitrary TCP and UDP ports, do port scanning, and deal with both IPv4 and IPv6. Unlike telnet(1), nc scripts nicely, and separates error messages onto standard error instead of sending them to standard output, as telnet(1) does with some.
